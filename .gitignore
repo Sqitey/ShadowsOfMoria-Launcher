@@ -1,0 +1,49 @@
+# Binaries & compiled artifacts (distributed via GitHub Releases, never committed)
+*.exe
+*.dll
+*.pdb
+*.so
+*.dylib
+*.zip
+*.7z
+*.tar.gz
+
+# Game & Unreal Engine assets (never redistribute copyrighted files)
+*.pak
+*.ucas
+*.utoc
+*.uasset
+*.uexp
+*.ubulk
+*.umap
+oo2core_*
+
+# Save games & local caches
+*.sav
+*.sav.sha256
+*.bak
+SaveGames*/
+dwarf_cache/
+cache/
+
+# Secrets, tokens, environment files & tooling state
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*session*
+*token*
+.wrangler/
+.secrets/
+
+# Logs & OS junk
+*.log
+logs/
+Thumbs.db
+.DS_Store
+
+# Build outputs
+target/
+dist/
+node_modules/
